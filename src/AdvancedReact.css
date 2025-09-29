@@ -1,0 +1,21 @@
+.course-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.course-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #9333ea;
+  margin-bottom: 15px;
+}
+
+.course-content {
+  font-size: 1.1rem;
+  color: #4b5563;
+  line-height: 1.6;
+  background: #fdf4ff;
+  padding: 20px;
+  border-radius: 10px;
+}

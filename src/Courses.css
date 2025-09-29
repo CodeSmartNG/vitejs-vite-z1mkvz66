@@ -1,0 +1,40 @@
+.course-search {
+  display: block;
+  margin: 0 auto 20px;
+  padding: 10px 15px;
+  width: 80%;
+  max-width: 300px;
+  border-radius: 6px;
+  border: 1px solid #d49d;
+  font-size: 1rem;
+}
+
+
+/* Courses.css */
+
+.courses-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 10px 80px;
+  text-align: center;
+}
+
+
+.course-search:focus {
+  
+  outline: none;
+  border-color: #3bd2f6; /* Tailwind blue-500 */
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.no-course-text {
+  color: #6b7280; /* Tailwind gray-500 */
+  font-size: 1.1rem;
+  margin-top: 20px;
+}

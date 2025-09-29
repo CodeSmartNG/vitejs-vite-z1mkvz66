@@ -1,0 +1,28 @@
+.course-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.course-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #047857; /* Tailwind green-700 */
+  margin-bottom: 15px;
+}
+
+.course-content {
+  font-size: 1.1rem;
+  color: #374151;
+  line-height: 1.6;
+  background: #f0fdf4;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.project-list li {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #065f46;
+}

@@ -1,0 +1,30 @@
+.course-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.course-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #0ea5e9; /* Tailwind sky-500 */
+  margin-bottom: 15px;
+}
+
+.course-content {
+  font-size: 1.1rem;
+  color: #1e293b;
+  line-height: 1.6;
+  background: #f0f9ff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  background: #e0f2fe;
+  border-left: 4px solid #0284c7;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}

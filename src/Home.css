@@ -1,0 +1,42 @@
+.home-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  background: linear-gradient(135deg, #007bff, #00c4ff);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.home-hero {
+  max-width: 600px;
+}
+
+.home-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.home-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #f0f0f0;
+}
+
+.home-btn {
+  background: white;
+  color: #007bff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.home-btn:hover {
+  background: #f0f0f0;
+  transform: scale(1.05);
+}
